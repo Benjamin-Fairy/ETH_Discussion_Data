@@ -3847,7 +3847,7 @@
       "bearish": 18,
       "neutral": 755
     },
-    "price": null
+    "price": 1663.07
   },
   {
     "timestamp": "2026-12-01 00:00:00",
@@ -3857,6 +3857,6 @@
       "bearish": 1,
       "neutral": 143
     },
-    "price": 1695.83
+    "price": 1691.6
   }
 ]
