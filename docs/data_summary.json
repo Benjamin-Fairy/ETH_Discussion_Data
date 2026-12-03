@@ -217,7 +217,7 @@
       "bearish": 46,
       "neutral": 940
     },
-    "price": 2997.94
+    "price": null
   },
   {
     "timestamp": "2025-12-03 00:00:00",
@@ -3857,6 +3857,6 @@
       "bearish": 6,
       "neutral": 599
     },
-    "price": null
+    "price": 1661.65
   }
 ]
