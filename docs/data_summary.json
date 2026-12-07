@@ -3901,12 +3901,22 @@
   },
   {
     "timestamp": "2026-12-06 00:00:00",
-    "volume": 910,
+    "volume": 1149,
     "sentiment": {
-      "bullish": 49,
+      "bullish": 62,
       "bearish": 16,
-      "neutral": 845
+      "neutral": 1071
     },
-    "price": null
+    "price": 1431.27
+  },
+  {
+    "timestamp": "2026-12-07 00:00:00",
+    "volume": 235,
+    "sentiment": {
+      "bullish": 6,
+      "bearish": 7,
+      "neutral": 222
+    },
+    "price": 1504.07
   }
 ]
