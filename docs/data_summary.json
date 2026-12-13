@@ -317,7 +317,7 @@
       "bearish": 69,
       "neutral": 814
     },
-    "price": 3084.17
+    "price": null
   },
   {
     "timestamp": "2025-12-13 00:00:00",
@@ -3967,6 +3967,16 @@
       "bearish": 15,
       "neutral": 483
     },
-    "price": 1468.3
+    "price": 1457.71
+  },
+  {
+    "timestamp": "2026-12-13 00:00:00",
+    "volume": 483,
+    "sentiment": {
+      "bullish": 20,
+      "bearish": 9,
+      "neutral": 454
+    },
+    "price": 1479.96
   }
 ]
