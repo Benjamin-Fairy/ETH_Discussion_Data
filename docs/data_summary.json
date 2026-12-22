@@ -4061,12 +4061,12 @@
   },
   {
     "timestamp": "2026-12-22 00:00:00",
-    "volume": 454,
+    "volume": 928,
     "sentiment": {
-      "bullish": 10,
-      "bearish": 16,
-      "neutral": 428
+      "bullish": 29,
+      "bearish": 36,
+      "neutral": 863
     },
-    "price": 1477.18
+    "price": 1482.36
   }
 ]
