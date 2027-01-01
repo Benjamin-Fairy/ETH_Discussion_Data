@@ -4161,12 +4161,12 @@
   },
   {
     "timestamp": "2027-01-01 00:00:00",
-    "volume": 135,
+    "volume": 611,
     "sentiment": {
-      "bullish": 3,
-      "bearish": 4,
-      "neutral": 128
+      "bullish": 28,
+      "bearish": 17,
+      "neutral": 566
     },
-    "price": 1607.47
+    "price": 1617.78
   }
 ]
